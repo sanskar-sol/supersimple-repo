@@ -2,5 +2,5 @@
 
 int main(void)
 {
-    printf("Change, world12\n");
+    printf("Change, world\n");
 }

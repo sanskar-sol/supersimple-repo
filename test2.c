@@ -2,5 +2,5 @@
 
 int main()
 {
-    printf("Jello World12\n");
+    printf("Jello World\n");
 }
